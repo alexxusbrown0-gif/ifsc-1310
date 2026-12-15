@@ -1,3 +1,4 @@
+
 html{
     box-sizing: border-box;
 
@@ -16,25 +17,22 @@ html{
 .img-right{
     float:right;
     margin: 10px 0 10px 20px;
-    border: 1px solid #c0c0c0;
+    border: 1px solid #D8C2E5;
     padding:5px;
     max-width:33%;
 }
 .img-left{
     float:left;
     margin: 10px 20px 10px 0;
-    border: 1px solid #c0c0c0;
+    border: 1px solid #D8C2E5;
     padding: 5px;
 }
 .img-center{
     display:block;
     margin: 20px auto;
-    border: 1px solid #c0c0c0;
+    border: 1px solid #D8C2E5;
     padding:5px;
 }
-
-
-
 
 img {
     max-width: 100%;
@@ -44,13 +42,15 @@ img {
 body{
     font-family: 'Orbitron', sans-serif;
     margin:0;
+    background-color: #FDF7FC;
+    color: #493750;
 }
 
 header.primary{
-    background-color:#922727;
+    background-color:#C9A7D8;
     text-align: center;
-    color: #ffff;
-    text-shadow: 2px 2px #000000;
+    color: #ffffff;
+    text-shadow: 2px 2px #755481;
 
     padding: 6em 2em;
     position: relative;
@@ -100,15 +100,15 @@ header.primary nav a:link,
 header.primary nav a:visited{
     color:white;
     text-decoration: none;
-    background-color: #000000;
-    background-color: rgba(140,60,42,.7);
+    background-color: #755481;
+    background-color: rgba(117,84,129,.8);
     padding:8px 16px;
     transition: 0.6s;
     display:block;
 }
 header.primary nav a:hover,
 header.primary nav a:active{
-    background-color: rgba(140,60,42,1);
+    background-color: #D98FB5;
 }
 
 section#content{
@@ -116,18 +116,18 @@ section#content{
 }
 section#content h2{
     font-family: "Goldman", cursive;
-    color: #D96B43;
+    color: #A477B5;
 }
 
 section#content h3{
     font-family: "Goldman", cursive;
-    color: #8C3C2A;
+    color: #C16D9B;
     font-size:1.5rem;
 }
 
 section#content table{
     width:100%;
-    border:1px solid #c0c0c0;
+    border:1px solid #D8C2E5;
     border-collapse:collapse;
 }
 section#content caption{
@@ -136,30 +136,30 @@ section#content caption{
     margin:10px;
     font-family: "Goldman",cursive;
     font-size: 2em;
-    color:#33536b;
+    color:#755481;
 }
 section#content th{
-    background:#181c1f;
+    background:#755481;
     color:#ffffff;
     text-align:left;
     padding:10px;
 }
 
 section#content td{
-    border:1px solid #c0c0c0;
+    border:1px solid #D8C2E5;
     padding:5px;
 }
 section#content tr:nth-child(even){
-    background: #DCDCDC;
+    background: #F6DCE8;
 
 }
 section#content tr:hover{
-    background:#8EA;
+    background:#E8D7F1;
 
 }
 
 section#articles {
-    background: #181c1f;
+    background: #E8D7F1;
     padding: 40px 0;
 }
 
@@ -172,50 +172,50 @@ section#articles .container {
     flex-wrap: wrap;
     max-width: 900px;
     margin: 0 auto;
-    border-bottom: 1px solid #c0c0c0;
+    border-bottom: 1px solid #C9A7D8;
     padding: 0 0 4em 0;
 }
 
 section#articles h2,
 #content h2{
     flex: 0 0 100%;
-    color: #33536b;
+    color: #755481;
     text-align: center;
     font-family:"Goldman", cursive;
     font-size: 2em;
 }
 section#articles h2{
-    color: #fff;
-    text-shadow: 2px 2px #000;
+    color: #755481;
+    text-shadow: none;
 }
 #articles article.post{
     flex:1;
-    box-shadow: 0 44px 8px rgba(0,0,0,0.4);
+    box-shadow: 0 44px 8px rgba(117,84,129,0.2);
     padding:10px;
     transition: 0.6s;
     font-size:0.8rem;
     border-radius: 10px;
-    background: #fff;
+    background: #FDF7FC;
 }
 #articles article.post h2{
     font-size:1.5em;
     text-shadow: none;
 }
 #articles article.post:hover{
-    box-shadow: 0 8px 16px rgba(0,0,0,0.4);
+    box-shadow: 0 8px 16px rgba(117,84,129,0.3);
 }
 #articles article time,
 #articles article figcaption,
 #articles article footer{
     font-size:0.8em;
-    color:#c0c0c0;
+    color:#A477B5;
     text-transform: uppercase;
 }
 #articles .post a:link,
 #articles .post a:visited{
-    color: #F28D52;
+    color: #C16D9B;
     text-decoration: none;
-    text-shadow:1px 1px #000;
+    text-shadow:1px 1px #F6DCE8;
 }
 #articles .post figure{
     margin:0;
@@ -240,8 +240,8 @@ section#articles h2{
 /* ------------- Aside ------------- */
 
 aside[role="complementary"] {
-    background-color: #181c1f;
-    color: #ffffff;
+    background-color: #C9A7D8;
+    color: #493750;
     padding: 2.5em;
 }
 
@@ -259,6 +259,7 @@ aside .aside-content {
 aside .aside-content h3 {
     font-size: 1.3em;
     margin-bottom: 15px;
+    color: #755481;
 }
 
 aside .aside-content p {
@@ -273,7 +274,7 @@ aside .aside-content table {
 }
 
 aside .aside-content table td {
-    border-bottom: 1px solid #ffffff;
+    border-bottom: 1px solid #FDF7FC;
     padding: 10px;
 }
 
@@ -286,7 +287,7 @@ aside article footer{
 
 /* Footer */
 footer {
-    background-color: #181c1f;
+    background-color: #755481;
     color: white;
     text-align: center;
     padding: 25px;
@@ -294,11 +295,12 @@ footer {
 }
 
 footer a {
-    color: #F28D52;
+    color: #F6DCE8;
     text-decoration: none;
 }
 
 footer a:hover {
+    color: #ffffff;
     text-decoration: underline;
 }
 
@@ -333,7 +335,7 @@ section#articles .container {
     flex-direction: column;
     justify-content: space-between;
     flex-wrap: wrap;
-    border-bottom: 1px solid #c0c0c0;
+    border-bottom: 1px solid #C9A7D8;
     padding: 0 0 4em 0;
 }
 
